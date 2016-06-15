@@ -12,7 +12,7 @@ The model:
 
     export default Model.extend({
       name: attr('string'),
-      body: attr('string')
+      body: attr('string'),
 
       publish: memberAction({
         path: 'publish',
